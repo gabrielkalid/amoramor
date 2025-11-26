@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornal do Amor - Caso do Garoto de Ipatinga</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', 'Times New Roman', serif;
+        }
+        
+        body {
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(to right, #c70000, #e60000);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-bottom: 5px solid #990000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        
+        .header-content h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header-content p {
+            font-size: 18px;
+            font-style: italic;
+        }
+        
+        .breaking-news {
+            background: #ffcc00;
+            color: #990000;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 20px;
+            border-top: 2px solid #990000;
+            border-bottom: 2px solid #990000;
+        }
+        
+        /* Main Content */
+        .main-article {
+            background: white;
+            margin: 30px 0;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #c70000;
+        }
+        
+        .article-header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e60000;
+            padding-bottom: 20px;
+        }
+        
+        .article-header h2 {
+            font-size: 36px;
+            color: #c70000;
+            margin-bottom: 15px;
+        }
+        
+        .article-meta {
+            color: #666;
+            font-size: 16px;
+            font-style: italic;
+        }
+        
+        .article-content {
+            font-size: 18px;
+        }
+        
+        .article-content p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .highlight {
+            background: #fff0f0;
+            padding: 20px;
+            border-left: 4px solid #c70000;
+            margin: 25px 0;
+            font-style: italic;
+        }
+        
+        .quote {
+            background: #f8f8f8;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 25px 0;
+            text-align: center;
+            border: 2px dashed #c70000;
+        }
+        
+        .quote p {
+            font-size: 22px;
+            color: #c70000;
+            font-weight: bold;
+        }
+        
+        .image-placeholder {
+            background: #e9e9e9;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 25px 0;
+            border-radius: 8px;
+            border: 2px solid #c70000;
+        }
+        
+        .image-placeholder i {
+            font-size: 60px;
+            color: #c70000;
+        }
+        
+        /* Facts Box */
+        .facts-box {
+            background: #fff0f0;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border: 2px solid #c70000;
+        }
+        
+        .facts-box h3 {
+            color: #c70000;
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 24px;
+        }
+        
+        .facts-box ul {
+            list-style-type: none;
+        }
+        
+        .facts-box li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .facts-box li:before {
+            content: "❤️";
+            position: absolute;
+            left: 0;
+        }
+        
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .social-links {
+            margin: 20px 0;
+        }
+        
+        .social-links a {
+            color: white;
+            font-size: 24px;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+        
+        .social-links a:hover {
+            color: #ffcc00;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 32px;
+            }
+            
+            .article-header h2 {
+                font-size: 28px;
+            }
+            
+            .main-article {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>JORNAL DO AMOR</h1>
+                <p>As notícias mais quentes do coração</p>
+            </div>
+        </div>
+    </header>
+    
+    <div class="breaking-news">
+        <div class="container">
+            <i class="fas fa-bullhorn"></i> NOTÍCIA DE ÚLTIMA HORA: CASO DO AMOR CARO EM IPATINGA
+        </div>
+    </div>
+    
+    <div class="container">
+        <article class="main-article">
+            <div class="article-header">
+                <h2>Garoto de Ipatinga sofre mal súbito ao descobrir o preço do amor verdadeiro</h2>
+                <div class="article-meta">
+                    Por Redação do Jornal do Amor | Publicado em: Quarta-feira, 15 de Novembro de 2023
+                </div>
+            </div>
+            
+            <div class="article-content">
+                <p>IPATINGA - Um jovem residente na cidade de Ipatinga, Minas Gerais, passou por um susto de grandes proporções nesta quarta-feira, por volta das 15 horas. Conforme apurações exclusivas da nossa reportagem, o rapaz sofreu um mal súbito ao tomar consciência plena das dimensões financeiras de um amor verdadeiro.</p>
+                
+                <div class="image-placeholder">
+                    <i class="fas fa-heart-broken"></i>
+                </div>
+                
+                <p>O incidente ocorreu durante uma conversa rotineira com sua amada, Ana Flávia. Testemunhas relatam que o jovem, anteriormente tranquilo, começou a apresentar sinais de agitação ao discutir planos futuros e necessidades financeiras do casal.</p>
+                
+                <div class="highlight">
+                    <p><strong>FATO RELEVANTE:</strong> Fontes próximas ao casal confirmaram que Ana Flávia possui um padrão de vida elevado, com gostos refinados que exigem um investimento considerável do parceiro.</p>
+                </div>
+                
+                <p>Após o susto inicial, o garoto se recuperou completamente e já se comunica normalmente com a namorada. Em entrevista exclusiva ao Jornal do Amor, ele demonstrou plena consciência da situação e aceitação de seu destino amoroso.</p>
+                
+                <div class="quote">
+                    <p>"Ela é difícil demais, mas eu amo ela do tamanho da dificuldade que ela é"</p>
+                </div>
+                
+                <p>Especialistas em relacionamentos consultados pela nossa redação analisaram o caso. Dr. Coração Alquebrado, PhD em Amor Contemporâneo, comentou: "Este é um fenômeno comum nos dias atuais. O amor moderno exige não apenas compatibilidade emocional, mas também financeira. O rapaz demonstra maturidade ao reconhecer que o desafio faz parte da beleza do relacionamento."</p>
+                
+                <div class="facts-box">
+                    <h3>DESTAQUES DO CASO</h3>
+                    <ul>
+                        <li>Incidente ocorreu em Ipatinga-MG, nesta quarta-feira</li>
+                        <li>Garoto sofreu mal súbito por volta das 15h</li>
+                        <li>Causa: Amor por Ana Flávia e suas exigências financeiras</li>
+                        <li>Rapaz já se recuperou completamente</li>
+                        <li>Decidiu trabalhar 15x mais para prover o relacionamento</li>
+                        <li>Declarou: "Amo ela do tamanho da dificuldade"</li>
+                    </ul>
+                </div>
+                
+                <p>Apesar do susto, o desfecho é positivo. O jovem aceitou o desafio e decidiu aumentar sua produtividade em 1500%, demonstrando que quando o amor é verdadeiro, nenhum obstáculo é grande demais.</p>
+                
+                <p>O casal segue unido e feliz, planejando o futuro com a consciência de que o amor, assim como as contas, precisa ser cultivado diariamente.</p>
+            </div>
+        </article>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>JORNAL DO AMOR - Notícias quentes direto do coração</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2023 Jornal do Amor. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
